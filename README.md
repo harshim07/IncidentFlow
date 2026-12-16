@@ -169,17 +169,14 @@ npm run build
 ```
 
 ## Screenshots
+<img width="1917" height="843" alt="image" src="https://github.com/user-attachments/assets/c4281070-c438-47ce-99b6-16b9d360361c" />
 
-<!-- Add screenshots here after running the app locally:
-     e.g. dashboard, incident list, incident form.
-     Suggested: drag images into this repo under docs/screenshots/ and link them. -->
 
 _Screenshots will be added once the app is running locally with sample data._
 
 ## Code0 development experience
-
-This project was built with Code0's planned-development workflow. Genuine contributions during development:
-
+I used Code0 as a development assistant to plan, implement, and debug IncidentFlow. I reviewed its suggestions and validated changes with automated tests and builds rather than relying on generated code alone.
+## Specific tasks
 1. **Architecture planning** — Code0 produced and submitted a phased implementation plan (backend scaffolding → models/middleware → validators → controllers → routes → tests → frontend auth → layout/components → incident pages → integration → README) for human approval before any code was written. I reviewed and approved that plan.
 2. **Backend implementation** — Code0 generated the Express/Mongoose backend (auth with bcrypt + JWT, incident CRUD, validators, centralized error handling). I verified it by running the Jest + Supertest suite.
 3. **Debugging via tests** — The test run surfaced real bugs that were fixed: the User pre-save hook used an arrow function so `this` never bound to the document (passwords were not hashed correctly); the incident validator wrongly demanded a client-supplied `user` field on create (the owner must come from the JWT); partial PUT updates were rejected; and malformed Mongo IDs returned a 500 instead of a clean 400. Afterfixes, the suite went from 5/21 → 11/21 → **21/21 passing**.
