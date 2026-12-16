@@ -171,13 +171,11 @@ npm run build
 ## Screenshots
 <img width="662" height="622" alt="image" src="https://github.com/user-attachments/assets/13629318-7775-42f8-8e01-d575521ba052" />
 
-<img width="100" height="843" alt="image" src="https://github.com/user-attachments/assets/c4281070-c438-47ce-99b6-16b9d360361c" />
-<img width="1000" height="825" alt="image" src="https://github.com/user-attachments/assets/edbc42cc-4af7-40cc-9816-74b9c6a8830a" />
-<img width="1000" height="837" alt="image" src="https://github.com/user-attachments/assets/ec68ba67-a21e-4925-9cc5-84ac12f851ac" />
-<img width="1000" height="832" alt="image" src="https://github.com/user-attachments/assets/834fe603-bd3f-4329-a823-200eeed669a5" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/c4281070-c438-47ce-99b6-16b9d360361c" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/edbc42cc-4af7-40cc-9816-74b9c6a8830a" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/ec68ba67-a21e-4925-9cc5-84ac12f851ac" />
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/834fe603-bd3f-4329-a823-200eeed669a5" />
 
-
-_Screenshots will be added once the app is running locally with sample data._
 
 ## Code0 development experience
 I used Code0 as a development assistant to plan, implement, and debug IncidentFlow. I reviewed its suggestions and validated changes with automated tests and builds rather than relying on generated code alone.
