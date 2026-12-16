@@ -22,32 +22,10 @@ IncidentFlow is a full-stack **MERN** web application for teams to coordinate IT
 | Auth | JSON Web Tokens (`jsonwebtoken`), `bcryptjs` hashing |
 | Testing | Jest + Supertest + `mongodb-memory-server` (in-memory MongoDB for tests) |
 
-## Architecture
+## Flow
 
-```
-IncidentFlow/
-├── backend/                 # Express API (port 5000)
-│   ├── config/              # db.js — Mongoose connection
-│   ├── controllers/         # authController.js, incidentController.js
-│   ├── middleware/          # auth.js (JWT), error.js (centralized errors)
-│   ├── models/              # User.js, Incident.js
-│   ├── routes/              # authRoutes.js, incidentRoutes.js
-│   ├── utils/               # asyncHandler.js
-│   ├── validators/          # authValidator.js, incidentValidator.js
-│   ├── tests/               # auth.test.js, incident.test.js
-│   ├── server.js
-│   └── .env.example
-└── frontend/                # React + Vite SPA (port 5173)
-    └── src/
-        ├── components/      # common/ (Button, Input, Badge, …), layout/ (Sidebar, ProtectedRoute)
-        ├── context/         # AuthContext.jsx
-        ├── hooks/           # useAuth.js, useIncidents.js
-        ├── pages/           # Login, Register, Dashboard, IncidentList, IncidentForm, IncidentDetails
-        ├── services/        # api.js — Axios instance with JWT interceptor
-        └── utils/
-```
+<img width="800" height="1524" alt="WhatsApp Image 2026-12-16 at 11 47 42 PM" src="https://github.com/user-attachments/assets/a8aa97b3-5939-4a45-a69f-44001d8fcfaf" />
 
-Request flow: the React app calls the API through an Axios instance that attaches the JWT (`Authorization: Bearer …`). The `protect` middleware verifies the token, loads the current role from MongoDB, and sets `req.user`; the role is never trusted from the client at login. All authenticated members share incident visibility; assignment and creator/updater details are populated from team member records.
 
 ## Database models
 
