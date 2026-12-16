@@ -1,4 +1,4 @@
-# IncidentFlow — CloudOps Incident Management System
+# IncidentFlow — Incident Management System
 
 IncidentFlow is a full-stack **MERN** web application for teams to coordinate IT incident response in one shared workspace. Team Leads create and assign incidents; Engineers can view the shared queue and update the status of incidents assigned to them.
 
